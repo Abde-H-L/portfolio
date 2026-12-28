@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abderrahman Hachad Lebrini Portfolio</title>
+</head>
+<body>
+<header>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="https://github.com/Abde-H-L" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/abderrahman-hachad-lebrini/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="assets/cv.pdf" download>Download CV</a>
+    </nav>
+</header>
