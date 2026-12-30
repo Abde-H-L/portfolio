@@ -1,3 +1,4 @@
+<?php require __DIR__ . '/includes/lang.php'; ?>
 <?php require __DIR__ . '/includes/header.php'; ?>
 
 <main>
@@ -6,11 +7,11 @@
     </section>
 
     <section id="about">
-        <h2>About</h2>
+        <h2><?= $t['about'] ?></h2>
     </section>
 
     <section id="skills">
-        <h2>Skills</h2>
+        <h2><?= $t['skills'] ?></h2>
     </section>
 </main>
 

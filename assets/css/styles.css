@@ -96,3 +96,8 @@ footer {
     text-align: center;
     color: var(--muted);
 }
+
+nav a.active {
+    color: var(--text);
+    font-weight: 700;
+}
