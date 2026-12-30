@@ -133,3 +133,32 @@ nav a.active {
     background: var(--accent);
     transform: translateY(-4px);
 }
+
+.about-text {
+    max-width: 640px;
+    font-size: 1.15rem;
+    color: var(--muted);
+}
+
+h3 {
+    margin: 48px 0 16px;
+}
+
+.languages {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    list-style: none;
+}
+
+.languages li {
+    border: 1px solid var(--surface);
+    border-radius: 12px;
+    padding: 12px 20px;
+}
+
+.languages span {
+    display: block;
+    color: var(--muted);
+    font-size: 0.9rem;
+}

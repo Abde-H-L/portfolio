@@ -16,6 +16,14 @@
 
     <section id="about">
         <h2><?= $t['about'] ?></h2>
+        <p class="about-text"><?= $t['about_text'] ?></p>
+
+        <h3><?= $t['languages'] ?></h3>
+        <ul class="languages">
+            <?php foreach ($t['language_list'] as $name => $level): ?>
+            <li><strong><?= $name ?></strong> <span><?= $level ?></span></li>
+            <?php endforeach; ?>
+        </ul>
     </section>
 
     <section id="skills">
