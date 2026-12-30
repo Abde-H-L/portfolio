@@ -23,7 +23,6 @@ body {
     line-height: 1.6;
 }
 
-/* Nav */
 header {
     position: sticky;
     top: 0;
@@ -63,7 +62,6 @@ nav .cv:hover {
     text-decoration: none;
 }
 
-/* Secciones */
 section {
     max-width: 1000px;
     margin: 0 auto;
@@ -100,4 +98,38 @@ footer {
 nav a.active {
     color: var(--text);
     font-weight: 700;
+}
+
+.hero-text {
+    max-width: 560px;
+    margin-top: 24px;
+    font-size: 1.25rem;
+    color: var(--muted);
+}
+
+.hero-looking {
+    margin-top: 8px;
+    font-weight: 600;
+}
+
+.bubbles {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 48px;
+}
+
+.bubbles a {
+    background: var(--surface);
+    color: var(--text);
+    text-decoration: none;
+    padding: 12px 28px;
+    border-radius: 999px;
+    transition: transform 0.2s, background 0.2s;
+}
+
+.bubbles a:hover {
+    background: var(--accent);
+    transform: translateY(-4px);
 }

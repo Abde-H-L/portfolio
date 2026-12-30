@@ -4,6 +4,14 @@
 <main>
     <section id="home">
         <h1>Abderrahman Hachad Lebrini</h1>
+        <p class="hero-text"><?= $t['hero_text'] ?></p>
+        <p class="hero-looking"><?= $t['hero_looking'] ?></p>
+
+        <div class="bubbles">
+            <a href="#about"><?= $t['nav_about'] ?></a>
+            <a href="#skills"><?= $t['nav_skills'] ?></a>
+            <a href="#contact"><?= $t['nav_contact'] ?></a>
+        </div>
     </section>
 
     <section id="about">
