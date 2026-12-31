@@ -18,4 +18,6 @@ return [
         'Árabe'                    => 'Intermedio',
         'Francés'                  => 'Básico',
     ],
+    'soon' => 'Proyectos próximamente.',
+    'code' => 'Ver código',
 ];

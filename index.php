@@ -1,4 +1,5 @@
 <?php require __DIR__ . '/includes/lang.php'; ?>
+<?php $skills = require __DIR__ . '/data/skills.php'; ?>
 <?php require __DIR__ . '/includes/header.php'; ?>
 
 <main>
@@ -28,6 +29,40 @@
 
     <section id="skills">
         <h2><?= $t['skills'] ?></h2>
+
+        <?php foreach ($skills as $skill): ?>
+            <details class="skill">
+                <summary>
+                    <strong><?= $skill['title'][$lang] ?></strong>
+                    <span><?= $skill['text'][$lang] ?></span>
+                </summary>
+
+                <ul class="tags">
+                    <?php foreach ($skill['tags'] as $tag): ?>
+                        <li><?= $tag ?></li>
+                    <?php endforeach; ?>
+                </ul>
+
+                <?php if (empty($skill['projects'])): ?>
+                    <p><?= $t['soon'] ?></p>
+                <?php endif; ?>
+
+                <?php foreach ($skill['projects'] as $project): ?>
+                    <article class="project">
+                        <h4><?= $project['name'] ?></h4>
+                        <p><?= $project['text'][$lang] ?></p>
+
+                        <?php foreach ($project['images'] as $image): ?>
+                            <img src="assets/img/<?= $image ?>" alt="<?= $project['name'] ?>" loading="lazy">
+                        <?php endforeach; ?>
+
+                        <?php if (!empty($project['url'])): ?>
+                            <a href="<?= $project['url'] ?>" target="_blank" rel="noopener"><?= $t['code'] ?></a>
+                        <?php endif; ?>
+                    </article>
+                <?php endforeach; ?>
+            </details>
+        <?php endforeach; ?>
     </section>
 </main>
 
